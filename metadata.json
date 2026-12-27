@@ -1,0 +1,6 @@
+{
+  "name": "YouLearn",
+  "description": "مجتمع المعرفة والإبداع — منصة تواصل اجتماعي تعليمية تجمع الطلاب والمدرسين وصناع المحتوى التعليمي لمشاركة الدروس والفيديوهات والملخصات والتعلم التفاعلي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

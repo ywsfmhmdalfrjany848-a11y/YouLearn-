@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">YouLearn</string>
+    <string name="app_tagline_ar">مجتمع المعرفة</string>
+    <string name="app_tagline_en">Learning Community</string>
+    <string name="nav_home_ar">الرئيسية</string>
+    <string name="nav_home_en">Home</string>
+    <string name="nav_search_ar">البحث</string>
+    <string name="nav_search_en">Search</string>
+    <string name="nav_study_ar">الدراسة</string>
+    <string name="nav_study_en">Study</string>
+    <string name="nav_quizzes_ar">الاختبارات</string>
+    <string name="nav_quizzes_en">Quizzes</string>
+    <string name="nav_videos_ar">الفيديوهات</string>
+    <string name="nav_videos_en">Videos</string>
+</resources>
